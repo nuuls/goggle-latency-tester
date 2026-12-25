@@ -6,7 +6,6 @@ Clips that are already there are only verified; nothing is overwritten or delete
 from pathlib import Path
 import hashlib, json, os, subprocess, tempfile
 from datetime import datetime
-from zoneinfo import ZoneInfo
 from sets import OUT, RUNS, args, pick
 
 run, card, dest = args('RUN CARD_DIR FOOTAGE_DIR', 3)[:3]
@@ -38,7 +37,7 @@ for f in files:
         ':format_tags=creation_time', '-of', 'json', str(p)]))
     v, = probe['streams']
     utc = probe['format']['tags']['creation_time']
-    local = datetime.fromisoformat(utc).astimezone(ZoneInfo('Europe/Berlin')).isoformat()
+    local = datetime.fromisoformat(utc).astimezone().isoformat()
     records.append(dict(name=f.name, size=p.stat().st_size, sha256=h.hexdigest(), **v,
                         creation_time=utc, local_time=local))
     print('SHA-256 matches', p.name, local, flush=True)

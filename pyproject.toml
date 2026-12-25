@@ -5,6 +5,7 @@ description = "Measure FPV goggle latency from high-speed video"
 authors = [
     { name = "nuuls", email = "nilsv21@gmail.com" }
 ]
+license = "MIT"
 requires-python = ">=3.13"
 dependencies = [
     "matplotlib>=3.11.2",

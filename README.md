@@ -75,3 +75,7 @@ Results in `out/<run>/`:
 `latency.py` also works alone on any clip or folder (`uv run latency.py VIDEO`) and at other frame rates. On
 its own it drops stretches where the goggle is less than 6 ms behind, and it can time almost no flips of PAL
 goggles; the scripts handle both.
+
+## License
+
+[MIT](LICENSE)
