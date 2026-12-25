@@ -7,6 +7,9 @@ view of that monitor. The monitor runs the [latency-tester](https://github.com/t
 page, whose black and white stripes swap places every ~123 ms. Latency is the time from the swap on the
 monitor to the first goggle refresh that shows at least 3% of the change, measured for every flip.
 
+It is meant to be run with an AI coding agent. [AGENTS.md](AGENTS.md) tells the agent how to adapt the scripts
+to your monitor, camera and goggles, and how to check the results.
+
 ## Setup
 
 Needs [uv](https://docs.astral.sh/uv/) and `ffmpeg`/`ffprobe` on the PATH. uv installs Python 3.13 and the
